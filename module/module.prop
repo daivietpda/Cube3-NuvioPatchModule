@@ -1,6 +1,6 @@
-id=onn_nuvio_fel
-name=onn 4K Pro Nuvio DV FEL
-version=2026.12.15.1
-versionCode=2026121501
-author=kushmint
-description=Dolby Vision profile 7 FEL in Nuvio's built-in ExoPlayer (needs Zygisk and the onn_dvfel module). Set Nuvio's Dolby Vision Handling to Off (native).
+id=cube3_nuvio_fel
+name=Fire TV Cube 3 Nuvio DV FEL
+version=2026.12.18.1
+versionCode=2026121801
+author=kushmint, daivietpda
+description=Dolby Vision profile 7 FEL in Nuvio's built-in ExoPlayer on Fire TV Cube 3 (needs Zygisk and active dvfel.ko). Set Nuvio's Dolby Vision Handling to Off (native).
