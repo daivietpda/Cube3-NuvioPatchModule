@@ -4,6 +4,8 @@
 
 No LSPosed is needed, and nothing in Nuvio's APK is changed. Turn the module off or remove it and Nuvio is stock again.
 
+> **Important:** In Nuvio's player settings, you must set **Dolby Vision Handling** to **Off (native)**. Otherwise Nuvio modifies or strips the Dolby Vision stream before it reaches `MediaCodec` and FEL cannot work.
+
 Adapted from kushmint's [ONN4k-NuvioPatchModule](https://github.com/kushmint/ONN4k-NuvioPatchModule) (`onn_nuvio_fel`), adding OpenMAX (`OMX.amlogic.*`) support alongside unified Codec2 (`c2.amlogic.*`) support, Android 9 `native_setup` 3-arg ABI probing, `video/hevc` P7/P8 fallback upgrade with rollback protection, Nuvio Arc (`com.nuvio.tv.test`) package targeting, and `code_cache` library loading fallback for FireOS SELinux policies.
 
 ## What you need
@@ -25,7 +27,7 @@ Adapted from kushmint's [ONN4k-NuvioPatchModule](https://github.com/kushmint/ONN
    adb shell su -c "magisk --install-module /data/local/tmp/cube3-nuvio-fel-<version>.zip"
    adb reboot
    ```
-4. **Nuvio.** In Nuvio's player settings set **Dolby Vision Handling** (DV7 handling) to **Off (native)**. Other modes (HDR10 base layer, DV 8.1 via libdovi, strip DV) rewrite or strip the Dolby Vision stream inside Nuvio before it reaches `MediaCodec`, leaving no enhancement layer for the module.
+4. **Nuvio.** In Nuvio's player settings, set **Dolby Vision Handling** to **Off (native)**. Other modes (HDR10 base layer, DV 8.1 via libdovi, strip DV) rewrite or strip the Dolby Vision stream inside Nuvio before it reaches `MediaCodec`, leaving no enhancement layer for the module.
 
 ### Check it is working
 
